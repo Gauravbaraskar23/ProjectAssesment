@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    {% include 'api/hero.html' %}
+    {% comment %} {% include 'home/why_us.html' %} {% endcomment %}
+    {% include 'api/projects.html' %}
+    {% include 'api/clients.html' %}
+    {% comment %} {% include 'api/contact.html' %} {% endcomment %}
+    {% comment %} {% include 'api/newsletter.html' %} {% endcomment %}
+{% endblock %}

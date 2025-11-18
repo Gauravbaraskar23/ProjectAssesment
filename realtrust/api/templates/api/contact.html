@@ -1,0 +1,33 @@
+<section>
+<div id="contactForm" 
+     style="display:none; position: fixed; inset: 0; background: rgba(0,0,50,0.8);
+            backdrop-filter: blur(5px); z-index: 9999; padding-top: 40px;">
+
+    <div class="container">
+        <div class="mx-auto p-5 rounded"
+             style="max-width: 450px; background: #0b1e39; color: white;">
+
+            <h3 class="text-center mb-4">Get a Free Consultation</h3>
+
+            <form method="POST" action="">
+                {% csrf_token %}
+
+                <input type="text" name="name" class="form-control mb-3" placeholder="Full Name" required>
+                <input type="email" name="email" class="form-control mb-3" placeholder="Email" required>
+                <input type="text" name="mobile" class="form-control mb-3" placeholder="Mobile Number" required>
+                <input type="text" name="city" class="form-control mb-4" placeholder="City" required>
+
+                <button type="submit" class="btn w-100"
+                        style="background: orange; color: white; font-weight: bold;">
+                    Get Quick Quote
+                </button>
+            </form>
+
+            <div class="text-center mt-3">
+                <a href="javascript:void(0)" onclick="closeContactForm()" style="color: #ddd;">Close</a>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+

@@ -1,0 +1,89 @@
+{% load static %}
+<section id = "whychose" class="premium-hero">
+    <div class="container position-relative">
+
+        <!-- LEFT TEXT -->
+        <div class="hero-text">
+            <h2 class="hero-title">Not Your Average Realtor</h2>
+            <p class="hero-desc">
+                We don’t just list homes — we build powerful visual experiences that 
+                capture attention, create emotional connection, and drive real results. 
+                With strategic marketing, expert design, and deep market insight, 
+                we elevate your property to its highest potential. 
+            </p>
+        </div>
+
+         {% comment %} <div class="wcu-right"> {% endcomment %}
+        <div class="bg-circle blue"></div>
+        <div class="bg-circle orange"></div>
+
+        <!-- RIGHT FLOATING IMAGES -->
+        {% comment %} <div class="floating-images"> {% endcomment %}
+<div id ="teen"style = "flex-direction : row; display :flex; gap : 30px; ">
+            {% comment %} <div class="circle-img img1"> {% endcomment %}
+                <img src="{% static 'images/Ellipse 11.svg' %}" alt="">
+            {% comment %} </div> {% endcomment %}
+
+            {% comment %} <div class="circle-img img2"> {% endcomment %}
+                <img src="{% static 'images/Ellipse 12.svg' %}" alt="">
+            {% comment %} </div> {% endcomment %}
+
+            {% comment %} <div class="circle-img img3"> {% endcomment %}
+                <img src="{% static 'images/Ellipse 13.svg' %}" alt="">
+            {% comment %} </div> {% endcomment %}
+        {% comment %} </div> {% endcomment %}
+        {% comment %} </div> {% endcomment %}
+
+    </div>
+</div>
+</section>
+
+
+<section class="py-5" style="background:#f7faff;">
+    <div class="container">
+
+        <h2 class="text-center mb-5 fw-bold" style="color:#42a5ff;">
+            Why Choose Us
+        </h2>
+
+        <div class="row g-4">
+
+          
+            <div class="col-md-4">
+                <div class="card text-center p-4 shadow-sm border-0 h-100">
+                    <img src="{% static 'images/home.svg' %}" alt="homeicon" style= "height:45px;">
+                    <h4 class="fw-bold mb-2">Potential ROI</h4>
+                    <p class="text-muted">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor 
+                        incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </div>
+
+           
+            <div class="col-md-4">
+                <div class="card text-center p-4 shadow-sm border-0 h-100">
+                    <img src="{% static 'images/Frame.svg' %}" alt="frameicon" style= "height:45px; color:#42a5ff;">
+                    <h4 class="fw-bold mb-2">Marketing</h4>
+                    <p class="text-muted">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor 
+                        incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </div>
+
+        
+            <div class="col-md-4">
+                <div class="card text-center p-4 shadow-sm border-0 h-100">
+                    <img src="{% static 'images/paintbrush-2.svg' %}" alt="paintbrush" style= "height:45px;">
+                    <h4 class="fw-bold mb-2">Design</h4>
+                    <p class="text-muted">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor 
+                        incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

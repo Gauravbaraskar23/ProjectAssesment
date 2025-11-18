@@ -1,0 +1,191 @@
+.choose-icon{
+    height: 20px;
+    width: 20px;
+}
+
+.three-image-row {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;             /* GAP between all images */
+    margin: 80px 0;
+}
+
+/* Half circle at left */
+.half-circle {
+    position: absolute;
+    left: -120px;          /* Move to left */
+    width: 160px;
+    height: 160px;
+    background: #42a5ff;
+    border-radius: 0 80px 80px 0;  /* Half circle (right open) */
+}
+
+
+.image-box {
+    position: relative;
+}
+
+.image-box img {
+    width: 150px;          /* Change size here */
+    height: auto;
+    border-radius: 12px;
+}
+
+
+.left-border::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    border-left: 4px solid #42a5ff;
+    border-top: 4px solid #42a5ff;
+    left: -12px;
+    top: -12px;
+    border-radius: 4px;
+}
+
+/* IMAGE 3 → Orange L-shaped border */
+.right-border::after {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    border-right: 4px solid #ff9800;
+    border-bottom: 4px solid #ff9800;
+    right: -12px;
+    bottom: -12px;
+    border-radius: 4px;
+}
+
+
+/* MAIN SECTION */
+.premium-hero {
+    padding: 80px 0;
+    background: #ffffff;
+    position: relative;
+}
+
+/* LEFT TEXT AREA */
+.hero-text {
+    max-width: 480px;
+}
+
+.hero-title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #42a5ff;
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* FLOATING IMAGE CONTAINER */
+.floating-images {
+    position: absolute;
+    right: 0;
+    top: 30px;
+    width: 420px;
+    height: 380px;
+}
+
+/* CIRCULAR IMAGE */
+.circle-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.circle-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* RANDOM PROFESSIONAL POSITIONS */
+.img1 {
+    top: 0px;
+    right: 150px;
+}
+
+.img2 {
+    top: 140px;
+    right: 190px;
+}
+
+.img3 {
+    top: 60px;
+    right: 320px;
+}
+
+
+#teen{
+   display: flex;
+   flex-direction: row;
+}
+/* <style> */
+
+.three-image-row {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;             /* GAP between all images */
+    margin: 80px 0;
+}
+
+/* Half circle at left */
+.half-circle {
+    position: absolute;
+    left: -120px;          /* Move to left */
+    width: 160px;
+    height: 160px;
+    background: #42a5ff;
+    border-radius: 0 80px 80px 0;  /* Half circle (right open) */
+}
+
+
+.image-box {
+    position: relative;
+}
+
+.image-box img {
+    width: 150px;          /* Change size here */
+    height: auto;
+    border-radius: 12px;
+}
+
+
+.left-border::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    border-left: 4px solid #42a5ff;
+    border-top: 4px solid #42a5ff;
+    left: -12px;
+    top: -12px;
+    border-radius: 4px;
+}
+
+
+.right-border::after {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    border-right: 4px solid #ff9800;
+    border-bottom: 4px solid #ff9800;
+    right: -12px;
+    bottom: -12px;
+    border-radius: 4px;
+}
+

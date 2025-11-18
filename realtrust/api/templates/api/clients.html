@@ -1,0 +1,34 @@
+<section id = "testi" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Happy Clients</h2>
+
+        <div class="row">
+            {% for client in clients %}
+            <div class="col-md-3 mb-4">
+                <div class="client-box text-center p-4 shadow-sm rounded-4" 
+                     style="border: 1px solid #e6e6e6; background:#fff;">
+
+                    <img src="{{ client.image.url }}" 
+                         class="rounded-circle mb-3" 
+                         width="90" height="90" 
+                         style="object-fit: cover; border:3px solid #0d6efd; padding:3px;">
+
+                    <p class="text-muted fst-italic" 
+                       style="min-height: 60px; font-size:14px;">
+                        "{{ client.description|truncatewords:20 }}"
+                    </p>
+
+                    <h6 class="text-primary mb-0" style="font-weight:600;">
+                        {{ client.name }}
+                    </h6>
+
+                    <small class="text-muted">
+                        {{ client.designation }}
+                    </small>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+    </div>
+</section>

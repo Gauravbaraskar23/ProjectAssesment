@@ -1,0 +1,103 @@
+{% load static %}
+
+<div style="
+    background-image: url('{% static "images/Rectangle.png" %}');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+">
+    <h2 style="font-size: 28px; font-weight: 600;">
+        Learn more about our listing process,<br>
+        as well as our additional staging and design work
+    </h2>
+
+    <!-- 2 Lines Gap -->
+    <div style="margin-top: 40px;"></div>
+
+    <!-- Learn More Button -->
+    <a href="#" style="
+        padding: 12px 28px;
+        background: #f4ff60ff;
+        color: #000;
+        text-decoration: none;
+        font-size: 18px;
+        border-radius: 6px;
+        font-weight: 600;
+    ">
+        Learn More
+    </a>
+</div>
+
+
+
+<!-- Sky Blue Middle Bar -->
+<div style="
+    background: #2542e9ff;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+">
+
+    <!-- Left Menu Links -->
+    <div style="display: flex; gap: 20px; font-size: 18px; font-weight: 500;">
+        <a href="/" style="text-decoration:none; color:#000;">Home</a>
+        <a href="#projects" style="text-decoration:none; color:#000;">Projects</a>
+        <a href="#whychose" style="text-decoration:none; color:#000;">Services</a>
+        <a href="#testi" style="text-decoration:none; color:#000;">Testimonials</a>
+    </div>
+
+    <!-- Right Subscribe Box -->
+    <form method="POST" action="{% url 'subscribe' %}" style="display: flex; gap: 10px; margin-top: 10px;">
+        {% csrf_token %}
+        <input type="email" name="email" placeholder="Email address" required style="
+            padding: 10px 12px;
+            border-radius: 5px;
+            border: 1px solid #999;
+        ">
+        <button type="submit" style="
+            padding: 10px 20px;
+            background: #0b64e9ff;
+            color:#fff;
+            border:none;
+            border-radius:5px;
+            font-weight:600;
+        ">Submit</button>
+    </form>
+
+</div>
+
+
+
+<!-- Dark Blue Bottom Bar -->
+<div style="
+    background: #13171dff;
+    padding: 18px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    {% comment %} gap: 20px; {% endcomment %}
+">
+
+    <!-- Logo Left Side -->
+    <div style="display:flex; align-items:center; gap:10px; margin:0 auto;">
+        <img src="{% static 'images/logo.png' %}" alt="Logo" style="height:40px;">
+        <span style="font-size:20px; font-weight:600;"></span>
+    </div>
+
+    <!-- Social Icons Right Side -->
+    <div style="display:flex; gap:15px; font-size:24px;">
+        <a href="#" style="color:white;"> <img src="{% static 'images/Frame.png' %}" alt="Logo" ></a>
+        <a href="#" style="color:white;"> <img src="{% static 'images/Group.png' %}" alt="Logo" ></a>
+        <a href="#" style="color:white;"> <img src="{% static 'images/Group-1.png' %}" alt="Logo" ></a>
+        <a href="#" style="color:white;"> <img src="{% static 'images/Linkedin.png' %}" alt="Logo" ></a>
+        {% comment %} <a href="#" style="color:white;"><i class="fab fa-facebook"></i></a>
+        <a href="#" style="color:white;"><i class="fab fa-linkedin"></i></a> {% endcomment %}
+    </div>
+
+</div>
